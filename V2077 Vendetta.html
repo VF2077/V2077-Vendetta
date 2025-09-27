@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>V 1984</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{
+      background:#808080;          /* gray background */
+      color:#fff;                  /* white text */
+      font-family: Arial, Helvetica, sans-serif;
+      margin:0;
+    }
+
+    .wrap{max-width:900px;margin:0 auto;padding:24px}
+
+    header{
+      text-align:center;
+      padding:14px 0 10px;
+      margin-bottom:16px;
+      border-bottom:2px solid #fff; /* underline the header section */
+    }
+
+    header h1{
+      font-size:14px;              /* as requested */
+      margin:0 0 8px 0;
+      font-weight:bold;
+    }
+
+    /* Writing area */
+    .panel{
+      background:rgba(0,0,0,.25);
+      border:1px solid rgba(255,255,255,.3);
+      border-radius:10px;
+      padding:16px;
+      margin:0 0 18px 0;
+    }
+
+    label{
+      display:block;
+      font-weight:bold;
+      margin-bottom:8px;
+    }
+
+    textarea{
+      width:100%;
+      min-height:140px;
+      border:1px solid #ff2e2e;
+      border-radius:10px;
+      padding:12px;
+      font-size:16px;
+      background:#1c1c1c;
+      color:#ffffff;
+      resize:vertical;
+      outline:none;
+    }
+    textarea::placeholder{color:#cfcfcf}
+
+    /* Project focus text */
+    .focus h2{
+      margin:0 0 8px 0;
+      font-size:18px;
+      border-bottom:1px solid rgba(255,255,255,.5);
+      padding-bottom:6px;
+    }
+    .focus p{margin:8px 0 0 0; line-height:1.6}
+
+    /* Banner image */
+    .bottom-image{
+      display:block;
+      width:100%;   /* full width */
+      height:auto;  /* maintain aspect ratio */
+      margin:30px 0 0 0;
+    }
+
+    footer{
+      color:#eee;
+      text-align:center;
+      padding:12px 0 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Will You Join The Fight For Liberation</h1>
+    </header>
+
+    <!-- Writing slot -->
+    <section class="panel" aria-labelledby="why">
+      <label id="why" for="message">
+        Why do you want to join the cause?
+      </label>
+      <textarea id="message" name="message"
+        placeholder="Share your reason, your vision, or the change you want to see..."></textarea>
+    </section>
+
+    <!-- Focus of the project -->
+    <section class="panel focus" aria-labelledby="focus-title">
+      <h2 id="focus-title">Project Focus</h2>
+      <p>
+        <strong>V 1984</strong> is a creative civic-engagement project that invites visitors to reflect on freedom,
+        accountability, and community power. The goal is to spark dialogue, collect personal pledges for positive
+        action, and connect people with local efforts that defend civil liberties, promote transparency, and uplift
+        voices that are too often ignored.
+      </p>
+    </section>
+  </div>
+
+  <!-- Full-width banner image at bottom -->
+  <img
+    class="bottom-image"
+    src="12e6fd90494993.Y3JvcCwxNjA5LDEyNTksMTMxLDA.jpg"
+    alt="V 1984 emblem banner"
+  />
+
+  <footer>
+    © <span id="y"></span> V 1984
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
